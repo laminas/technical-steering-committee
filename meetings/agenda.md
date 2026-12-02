@@ -16,3 +16,17 @@ This component is declared as a temporary solution:
 Nobody has asked for support to be added for PHP 8.5, and I don’t expect this to be the case for 8.6 either.
 Therefore, we should move it to security-only maintenance mode.
 (I wouldn’t mark it as deprecated, as we haven’t yet reached the point where version 4 of laminas-servicemanager is supported [in all related components](https://github.com/laminas/laminas-servicemanager/issues/216).)
+
+### Move laminas-psr7bridge to Security-Only Maintenance Mode
+
+There is [a pull request to remove laminas-psr7bridge](https://github.com/mezzio/mezzio-laminasrouter/pull/54) from mezzio-laminas-router.
+The benefits of doing so are:
+
+- Removing laminas-http from Mezzio.
+- Removing laminas-uri from Mezzio.
+- Removing laminas-loader from Mezzio.
+
+And we can retire laminas-psr7bridge, as the only other component that uses the bridge is laminas-mvc-middleware.
+
+We would therefore need to discuss the pull request itself, and whether the change is sufficient or whether anyone can see any side effects.
+And also whether we still need the bridge.
