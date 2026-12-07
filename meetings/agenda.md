@@ -30,3 +30,8 @@ And we can retire laminas-psr7bridge, as the only other component that uses the 
 
 We would therefore need to discuss the pull request itself, and whether the change is sufficient or whether anyone can see any side effects.
 And also whether we still need the bridge.
+
+### Nomination of Tyrsson
+
+I [nominate](https://github.com/laminas/technical-steering-committee/issues/285) tyrsson to be a Technical Steering Committee Members.
+We should discuss and vote on this nomination.
