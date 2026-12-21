@@ -14,8 +14,8 @@ Quorum WAS NOT met (4 out of 16 members were present).
 
 ### Move laminas-cache-storage-deprecated-factory to Security-Only Maintenance Mode
 
-[laminas-cache-storage-deprecated-factory](https://github.com/laminas/laminas-cache-storage-deprecated-factory) was intended to be used as a migration to [laminas-cache](https://github.com/laminas/laminas-cache) v3 in a more backwards compatible way.
-Since nobody has asked for support to be added for PHP 8.5 or 8.6, it could be moved into maintenance mode.
+[laminas-cache-storage-deprecated-factory](https://github.com/laminas/laminas-cache-storage-deprecated-factory) was intended to be used as a migration to [laminas-cache](https://github.com/laminas/laminas-cache) v3 in a more backwards-compatible way.
+Since nobody has asked for support to be added for PHP 8.5 or 8.6, it could be moved into security-only maintenance mode.
 
 #### Discussion
 
@@ -23,7 +23,7 @@ Frank proposed that the factory be kept, but its repo should be moved into secur
 
 #### Decisions
 
-Matthew created an async vote which passed.
+Matthew created an async vote, which passed.
 
 ### Move laminas-psr7bridge to Security-Only Maintenance Mode
 
@@ -35,17 +35,17 @@ Matthew was in favor of the change.
 
 #### Decisions
 
-Matthew created an async vote which passed.
+Matthew created an async vote, which passed.
 
 ### Nomination of Tyrsson
 
-Frank spoke before the meeting with [Joey Smith Tyrsson](https://github.com/Tyrsson) who was in favor of joining the Laminas TSC.
+Frank spoke before the meeting with [Joey Smith (@tyrsson)](https://github.com/tyrsson) who was in favor of joining the Laminas TSC.
 
 #### Discussion
 
 Frank opined that making Tyrsson a TSC member would benefit the committee.
-Tyrsson reminded the group that has worked on the Laminas project and can allocate additional time to it.
+Tyrsson reminded the group that he has worked on the Laminas project and can allocate additional time to it.
 
 #### Decisions
 
-Matthew created an async vote which passed.
+Matthew created an async vote, which passed.
